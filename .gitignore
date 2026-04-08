@@ -1,0 +1,88 @@
+# =============================================================================
+# Django
+# =============================================================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.env/
+.venv/
+env/
+venv/
+
+# Django secrets & local config
+*.env
+.env.local
+.env.*.local
+local_settings.py
+
+# Database
+db.sqlite3
+db.sqlite3-journal
+*.sqlite3
+
+# Django collected static / media
+/static/
+/staticfiles/
+/media/
+
+# Migrations — keep initial migrations, ignore auto-generated ones if preferred
+# (commented out — most projects commit migrations)
+ */migrations/*.py
+ !*/migrations/__init__.py
+
+# Django cache / sessions
+django_cache/
+
+# Coverage
+.coverage
+htmlcov/
+coverage.xml
+
+# =============================================================================
+# React / Node
+# =============================================================================
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.vite/
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+
+# Vite / TypeScript build artifacts
+*.tsbuildinfo
+
+# =============================================================================
+# IDE / Editor
+# =============================================================================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# =============================================================================
+# Python tooling
+# =============================================================================
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# =============================================================================
+# Misc
+# =============================================================================
+*.log
+*.bak
+*.tmp
